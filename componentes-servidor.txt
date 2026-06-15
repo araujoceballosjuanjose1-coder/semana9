@@ -1,0 +1,14 @@
+Sistema operativo
+Software base que administra el hardware del servidor y gestiona los recursos del sistema, permitiendo que entornos como Node.js y otras aplicaciones se ejecuten de manera segura.
+
+Node.js
+Entorno de ejecución que permite correr código JavaScript en el servidor. Destaca por su velocidad y eficiencia al manejar múltiples conexiones concurrentes mediante un modelo asíncrono.
+
+Aplicación ⁠server.js⁠
+Archivo principal que contiene el código y la lógica central de nuestro backend. Se encarga de procesar las solicitudes de los usuarios y devolver las respuestas correspondientes (como datos en formato JSON).
+
+Puerto
+Identificador numérico virtual que actúa como "puerta de entrada" en el servidor. Sirve para canalizar el tráfico de red de internet directamente hacia nuestra aplicación específica.
+
+Logs
+Registros históricos de eventos, accesos y errores del sistema. Son indispensables para monitorear el comportamiento del servidor en tiempo real y solucionar fallos rápidamente.
